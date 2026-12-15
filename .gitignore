@@ -1,0 +1,16 @@
+# Local Python environment and caches
+.venv/
+.venv_test/
+__pycache__/
+*.py[cod]
+
+# Downloaded datasets
+data/
+
+# Local editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Assignment instructions
+final-project.md
