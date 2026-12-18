@@ -4,7 +4,7 @@ ECE 6210: Machine Intelligence, George Washington University, Fall 2026.
 
 **Team:** Aliya Dostalizada, Farhad Alishov, Toghrul Mammadzada
 
-**Presentation video:** (add link here before submission)
+**Presentation video:** https://youtu.be/i2jUp9t0_24
 
 ## Summary
 Three-phase currents (Ia, Ib, Ic) and voltages (Va, Vb, Vc) are used to
@@ -182,4 +182,4 @@ All observed KNN errors were flagged in both tasks. For detection, most flagged 
 - Future work should test on independent simulated or measured fault events under different operating conditions and evaluate the full system latency.
 
 ## AI use disclosure
-Claude (Anthropic) was used to write the original code and README. ChatGPT (OpenAI) was used to review the technical implementation, check the results and validation procedure, develop the supplementary checks and plots, and revise this README. All scripts were run locally by a team member, who reproduced the reported results and reviewed the generated figures. The original KNN implementation was kept unchanged during the supplementary analysis.
+Claude (Anthropic) helped to write the original code and revise README. ChatGPT (OpenAI) was used to review the technical implementation, check the results and validation procedure, develop the supplementary plots, implement additional classifier comparisons, and revise the look of the slides. All scripts were run locally by a team member, who reproduced the reported results and reviewed the generated figures. The original KNN implementation was kept unchanged during the supplementary analysis.
