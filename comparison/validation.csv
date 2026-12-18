@@ -1,0 +1,57 @@
+task,model,estimator,validation_F1
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=1),0.99295866635727
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=3),0.9964815284080875
+Fault detection,KNN,KNeighborsClassifier(),0.9925179865513176
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=9),0.9920772334293948
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=15),0.9898723496675402
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=31),0.9845727022349717
+Fault detection,KNN,KNeighborsClassifier(n_neighbors=51),0.9761568313644227
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=2, random_state=42)",0.9012457433510066
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.9885485059189572
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.9889898645239114
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=8, random_state=42)",0.9881070692540141
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=12, random_state=42)",0.9925179865513176
+Fault detection,Tree,"DecisionTreeClassifier(max_depth=16, random_state=42)",0.9933992733726515
+Fault detection,Tree,DecisionTreeClassifier(random_state=42),0.9933992733726515
+Fault detection,Forest,"RandomForestClassifier(max_depth=2, n_jobs=1, random_state=42)",0.8651676763122483
+Fault detection,Forest,"RandomForestClassifier(max_depth=4, n_jobs=1, random_state=42)",0.9876655540002154
+Fault detection,Forest,"RandomForestClassifier(max_depth=6, n_jobs=1, random_state=42)",0.9872239596283354
+Fault detection,Forest,"RandomForestClassifier(max_depth=8, n_jobs=1, random_state=42)",0.9872239596283354
+Fault detection,Forest,"RandomForestClassifier(max_depth=12, n_jobs=1, random_state=42)",0.9933992733726515
+Fault detection,Forest,"RandomForestClassifier(max_depth=16, n_jobs=1, random_state=42)",0.9938398081225263
+Fault detection,Forest,"RandomForestClassifier(n_jobs=1, random_state=42)",0.9938398081225263
+Fault detection,SVM,SVC(C=0.01),0.9357720576210523
+Fault detection,SVM,SVC(C=0.1),0.9547376323692114
+Fault detection,SVM,SVC(C=1),0.9703794800464752
+Fault detection,SVM,SVC(C=10),0.9828035477245866
+Fault detection,SVM,SVC(C=100),0.986782285608788
+Fault detection,SVM,SVC(C=1000),0.9898723496675402
+Fault detection,SVM,SVC(C=10000),0.9916364064657655
+Fault type,KNN,KNeighborsClassifier(n_neighbors=1),0.9887075040314566
+Fault type,KNN,KNeighborsClassifier(n_neighbors=3),0.7627269689205748
+Fault type,KNN,KNeighborsClassifier(),0.9230064652166879
+Fault type,KNN,KNeighborsClassifier(n_neighbors=9),0.9106021030071663
+Fault type,KNN,KNeighborsClassifier(n_neighbors=15),0.7839184897671136
+Fault type,KNN,KNeighborsClassifier(n_neighbors=31),0.784399392756452
+Fault type,KNN,KNeighborsClassifier(n_neighbors=51),0.7833419869268925
+Fault type,Tree,"DecisionTreeClassifier(max_depth=2, random_state=42)",0.29435768415836994
+Fault type,Tree,"DecisionTreeClassifier(max_depth=4, random_state=42)",0.6953032326052545
+Fault type,Tree,"DecisionTreeClassifier(max_depth=6, random_state=42)",0.7216388042806262
+Fault type,Tree,"DecisionTreeClassifier(max_depth=8, random_state=42)",0.7250338641370896
+Fault type,Tree,"DecisionTreeClassifier(max_depth=12, random_state=42)",0.7353928155642844
+Fault type,Tree,"DecisionTreeClassifier(max_depth=16, random_state=42)",0.8053031415450521
+Fault type,Tree,DecisionTreeClassifier(random_state=42),0.9453665008291875
+Fault type,Forest,"RandomForestClassifier(max_depth=2, n_jobs=1, random_state=42)",0.6832586697612469
+Fault type,Forest,"RandomForestClassifier(max_depth=4, n_jobs=1, random_state=42)",0.707626056740515
+Fault type,Forest,"RandomForestClassifier(max_depth=6, n_jobs=1, random_state=42)",0.7325886171197122
+Fault type,Forest,"RandomForestClassifier(max_depth=8, n_jobs=1, random_state=42)",0.8118553380605213
+Fault type,Forest,"RandomForestClassifier(max_depth=12, n_jobs=1, random_state=42)",0.8972840507698289
+Fault type,Forest,"RandomForestClassifier(max_depth=16, n_jobs=1, random_state=42)",0.9343425938852435
+Fault type,Forest,"RandomForestClassifier(n_jobs=1, random_state=42)",0.9582399465300211
+Fault type,SVM,SVC(C=0.01),0.5982454702612848
+Fault type,SVM,SVC(C=0.1),0.6389775292297548
+Fault type,SVM,SVC(C=1),0.7135399563851912
+Fault type,SVM,SVC(C=10),0.7342327430590941
+Fault type,SVM,SVC(C=100),0.7492047917429996
+Fault type,SVM,SVC(C=1000),0.7785383655046576
+Fault type,SVM,SVC(C=10000),1.0

@@ -1,0 +1,5 @@
+task,review,samples,errors,error_rate
+Fault detection,False,1685,0,0.0
+Fault detection,True,718,45,0.06267409470752089
+Fault type,False,803,0,0.0
+Fault type,True,298,269,0.9026845637583892
