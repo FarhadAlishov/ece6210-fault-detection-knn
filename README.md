@@ -182,4 +182,14 @@ All observed KNN errors were flagged in both tasks. For detection, most flagged 
 - Future work should test on independent simulated or measured fault events under different operating conditions and evaluate the full system latency.
 
 ## AI use disclosure
-Claude (Anthropic) helped to write the original code and revise README. ChatGPT (OpenAI) was used to review the technical implementation, check the results and validation procedure, develop the supplementary plots, implement additional classifier comparisons, and revise the look of the slides. All scripts were run locally by a team member, who reproduced the reported results and reviewed the generated figures. The original KNN implementation was kept unchanged during the supplementary analysis.
+Claude (Anthropic) was used to write the original Python code and README.
+ChatGPT and Codex (OpenAI) were used to review the technical implementation,
+verify the results and validation procedure, develop supplementary checks
+and plots, implement the classifier comparison and review rule, revise the
+README, and assist with preparing the final report, presentation slides
+and speaking script. OpenAI ImageGen was used to create the presentation
+cover illustration.
+
+All three Python scripts were run locally by a team member, who reproduced
+the reported results and reviewed the generated figures. The original KNN
+implementation was kept unchanged during the supplementary analysis.
