@@ -2,7 +2,7 @@
 
 ECE 6210: Machine Intelligence, George Washington University, Fall 2026.
 
-**Team:** Aliya Dostalizada, Farhad Alishov, Toghrul Mammadzada
+**Team:** Aliya Dostalizade, Farhad Alishov, Toghrul Mammadzada
 
 **Presentation video:** https://youtu.be/i2jUp9t0_24
 
@@ -55,7 +55,7 @@ On macOS/Linux:
 source .venv/bin/activate
 ```
 
-Install the dependencies and run both scripts:
+Install the dependencies and run all scripts:
 ```bash
 python -m pip install -r requirements.txt
 python fault_knn.py
